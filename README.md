@@ -187,7 +187,7 @@ openpyxl
 
 ## 🙋 Author
 
-**Your Name**
+FATEH MOHAMMED SAYYED
 - GitHub: [https://github.com/fatehSayyed]
 - LinkedIn: [https://www.linkedin.com/in/fateh-sayyed-258569322]
 
